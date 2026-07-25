@@ -1,0 +1,45 @@
+import type { Payment } from '@/types'
+import { mockUsers } from './mockData'
+import { mockBuildings } from './mockBuildings'
+import { mockAgreements } from './mockAgreements'
+
+export const mockPayments: Payment[] = [
+  // ABC Business Center - Room 302 (Xavier) payments
+  { id: 'TXN-000001', agreement: mockAgreements[0], tenant: mockUsers[1], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[0].room, amount: 25000, paymentDate: '2026-01-28', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260128-001', status: 'verified', createdAt: '2026-01-28' },
+  { id: 'TXN-000002', agreement: mockAgreements[0], tenant: mockUsers[1], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[0].room, amount: 25000, paymentDate: '2026-02-27', paymentMethod: 'Mobile Money', transactionRef: 'MOB-20260227-002', status: 'verified', createdAt: '2026-02-27' },
+  { id: 'TXN-000003', agreement: mockAgreements[0], tenant: mockUsers[1], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[0].room, amount: 25000, paymentDate: '2026-03-29', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260329-003', status: 'verified', createdAt: '2026-03-29' },
+  { id: 'TXN-000004', agreement: mockAgreements[0], tenant: mockUsers[1], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[0].room, amount: 25000, paymentDate: '2026-04-28', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260428-004', status: 'verified', createdAt: '2026-04-28' },
+  { id: 'TXN-000005', agreement: mockAgreements[0], tenant: mockUsers[1], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[0].room, amount: 25000, paymentDate: '2026-05-30', paymentMethod: 'Mobile Money', transactionRef: 'MOB-20260530-005', status: 'verified', createdAt: '2026-05-30' },
+  { id: 'TXN-000006', agreement: mockAgreements[0], tenant: mockUsers[1], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[0].room, amount: 25000, paymentDate: '2026-06-29', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260629-006', status: 'verified', createdAt: '2026-06-29' },
+  { id: 'TXN-000011', agreement: mockAgreements[0], tenant: mockUsers[1], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[0].room, amount: 25000, paymentDate: '2026-07-25', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260725-011', status: 'pending', createdAt: '2026-07-25' },
+
+  // ABC Business Center - Room 105 (Fatuma) payments
+  { id: 'TXN-000007', agreement: mockAgreements[1], tenant: mockUsers[3], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[1].room, amount: 18000, paymentDate: '2026-03-14', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260314-007', status: 'verified', createdAt: '2026-03-14' },
+  { id: 'TXN-000008', agreement: mockAgreements[1], tenant: mockUsers[3], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[1].room, amount: 18000, paymentDate: '2026-04-15', paymentMethod: 'Mobile Money', transactionRef: 'MOB-20260415-008', status: 'verified', createdAt: '2026-04-15' },
+  { id: 'TXN-000009', agreement: mockAgreements[1], tenant: mockUsers[3], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[1].room, amount: 18000, paymentDate: '2026-05-13', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260513-009', status: 'verified', createdAt: '2026-05-13' },
+  { id: 'TXN-000010', agreement: mockAgreements[1], tenant: mockUsers[3], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[1].room, amount: 18000, paymentDate: '2026-06-14', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260614-010', status: 'verified', createdAt: '2026-06-14' },
+
+  // ABC Business Center - Room 401 (Dawit as tenant) payments
+  { id: 'TXN-000012', agreement: mockAgreements[2], tenant: mockUsers[4], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[2].room, amount: 30000, paymentDate: '2026-02-08', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260208-012', status: 'verified', createdAt: '2026-02-08' },
+  { id: 'TXN-000013', agreement: mockAgreements[2], tenant: mockUsers[4], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[2].room, amount: 30000, paymentDate: '2026-03-09', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260309-013', status: 'verified', createdAt: '2026-03-09' },
+  { id: 'TXN-000014', agreement: mockAgreements[2], tenant: mockUsers[4], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[2].room, amount: 30000, paymentDate: '2026-04-08', paymentMethod: 'Mobile Money', transactionRef: 'MOB-20260408-014', status: 'verified', createdAt: '2026-04-08' },
+  { id: 'TXN-000015', agreement: mockAgreements[2], tenant: mockUsers[4], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[2].room, amount: 30000, paymentDate: '2026-05-09', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260509-015', status: 'verified', createdAt: '2026-05-09' },
+  { id: 'TXN-000016', agreement: mockAgreements[2], tenant: mockUsers[4], landlord: mockUsers[0], property: mockBuildings[0], room: mockAgreements[2].room, amount: 30000, paymentDate: '2026-06-08', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260608-016', status: 'verified', createdAt: '2026-06-08' },
+
+  // Unity Towers - Room 501 (Xavier) payments
+  { id: 'TXN-000017', agreement: mockAgreements[3], tenant: mockUsers[1], landlord: mockUsers[4], property: mockBuildings[1], room: mockAgreements[3].room, amount: 35000, paymentDate: '2026-04-04', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260404-017', status: 'verified', createdAt: '2026-04-04' },
+  { id: 'TXN-000018', agreement: mockAgreements[3], tenant: mockUsers[1], landlord: mockUsers[4], property: mockBuildings[1], room: mockAgreements[3].room, amount: 35000, paymentDate: '2026-05-04', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260504-018', status: 'verified', createdAt: '2026-05-04' },
+  { id: 'TXN-000019', agreement: mockAgreements[3], tenant: mockUsers[1], landlord: mockUsers[4], property: mockBuildings[1], room: mockAgreements[3].room, amount: 35000, paymentDate: '2026-06-04', paymentMethod: 'Mobile Money', transactionRef: 'MOB-20260604-019', status: 'verified', createdAt: '2026-06-04' },
+
+  // Unity Towers - Room 203 (Fatuma) payments
+  { id: 'TXN-000020', agreement: mockAgreements[4], tenant: mockUsers[3], landlord: mockUsers[4], property: mockBuildings[1], room: mockAgreements[4].room, amount: 22000, paymentDate: '2026-05-18', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260518-020', status: 'verified', createdAt: '2026-05-18' },
+  { id: 'TXN-000021', agreement: mockAgreements[4], tenant: mockUsers[3], landlord: mockUsers[4], property: mockBuildings[1], room: mockAgreements[4].room, amount: 22000, paymentDate: '2026-06-19', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260619-021', status: 'verified', createdAt: '2026-06-19' },
+
+  // Bole Medhanealem Tower - Room 101 (Abebe as tenant) payments
+  { id: 'TXN-000022', agreement: mockAgreements[5], tenant: mockUsers[0], landlord: mockUsers[4], property: mockBuildings[3], room: mockAgreements[5].room, amount: 28000, paymentDate: '2026-01-23', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260123-022', status: 'verified', createdAt: '2026-01-23' },
+  { id: 'TXN-000023', agreement: mockAgreements[5], tenant: mockUsers[0], landlord: mockUsers[4], property: mockBuildings[3], room: mockAgreements[5].room, amount: 28000, paymentDate: '2026-02-23', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260223-023', status: 'verified', createdAt: '2026-02-23' },
+  { id: 'TXN-000024', agreement: mockAgreements[5], tenant: mockUsers[0], landlord: mockUsers[4], property: mockBuildings[3], room: mockAgreements[5].room, amount: 28000, paymentDate: '2026-03-23', paymentMethod: 'Mobile Money', transactionRef: 'MOB-20260323-024', status: 'verified', createdAt: '2026-03-23' },
+  { id: 'TXN-000025', agreement: mockAgreements[5], tenant: mockUsers[0], landlord: mockUsers[4], property: mockBuildings[3], room: mockAgreements[5].room, amount: 28000, paymentDate: '2026-04-23', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260423-025', status: 'verified', createdAt: '2026-04-23' },
+  { id: 'TXN-000026', agreement: mockAgreements[5], tenant: mockUsers[0], landlord: mockUsers[4], property: mockBuildings[3], room: mockAgreements[5].room, amount: 28000, paymentDate: '2026-05-23', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260523-026', status: 'verified', createdAt: '2026-05-23' },
+  { id: 'TXN-000027', agreement: mockAgreements[5], tenant: mockUsers[0], landlord: mockUsers[4], property: mockBuildings[3], room: mockAgreements[5].room, amount: 28000, paymentDate: '2026-06-23', paymentMethod: 'Bank Transfer', transactionRef: 'BANK-20260623-027', status: 'verified', createdAt: '2026-06-23' },
+]
